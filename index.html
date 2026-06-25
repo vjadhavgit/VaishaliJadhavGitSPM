@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vaishali Jadhav — Staff Technical Program Manager · Product Operations</title>
+<meta name="description" content="Vaishali Jadhav — Staff Technical Program Manager, Product Operations. Driving enterprise transformation, AI readiness, and cross-functional delivery at scale." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Spline+Sans+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #EAEDF1; --surface: #FFFFFF; --surface-2: #F3F6F9;
+    --ink: #14202B; --ink-soft: #4A5763; --ink-faint: #76828D;
+    --line: #D6DCE3; --brand: #0E7C7B; --brand-deep: #0A5E5C;
+    --go: #1E8E5A; --review: #C77D11; --blocked: #C4453B; --pending: #9AA6B0;
+    --shadow: 0 1px 2px rgba(20,32,43,.06), 0 8px 28px rgba(20,32,43,.07);
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Inter", system-ui, sans-serif; font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  h1, h2, h3 { font-family: "Archivo", system-ui, sans-serif; margin: 0; letter-spacing: -.02em; line-height: 1.08; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+  .eyebrow { font-family: "Spline Sans Mono", monospace; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--brand-deep); }
+
+  nav { position: sticky; top: 0; z-index: 40; background: rgba(234,237,241,.82); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .nav-in { display: flex; align-items: center; justify-content: space-between; height: 62px; }
+  .brandmark { font-family: "Archivo"; font-weight: 800; font-size: 16px; }
+  .brandmark span { color: var(--brand); }
+  .nav-links { display: flex; gap: 26px; align-items: center; }
+  .nav-links a { font-size: 14px; color: var(--ink-soft); text-decoration: none; font-weight: 500; }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-links a.btn, .nav-links a.btn:hover { color: #fff; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; background: var(--brand); color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; padding: 9px 16px; border-radius: 9px; border: 1px solid var(--brand-deep); transition: background .18s ease, transform .18s ease; }
+  .btn:hover { background: var(--brand-deep); transform: translateY(-1px); }
+  .btn svg { width: 15px; height: 15px; }
+  @media (max-width: 720px) { .nav-links .hide-sm { display: none; } }
+
+  .hero { padding: 64px 0 36px; }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center; }
+  .hero h1 { font-size: clamp(34px, 5.4vw, 56px); font-weight: 800; }
+  .hero h1 .accent { color: var(--brand); }
+  .hero-lede { font-size: 18px; color: var(--ink-soft); margin: 20px 0 26px; max-width: 32em; }
+  .hero-meta { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 14px; color: var(--ink-faint); }
+  .hero-meta a { color: var(--brand-deep); text-decoration: none; font-weight: 600; }
+  .hero-meta a:hover { text-decoration: underline; }
+  .hero-cta { display: flex; gap: 12px; margin: 28px 0 0; flex-wrap: wrap; }
+  .btn-ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+  .btn-ghost:hover { background: var(--surface); border-color: var(--ink-faint); }
+  @media (max-width: 880px) { .hero-grid { grid-template-columns: 1fr; gap: 36px; } .hero { padding: 44px 0 24px; } }
+
+  .board { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px; overflow: hidden; }
+  .board-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+  .board-title { font-family: "Spline Sans Mono"; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-faint); }
+  .lamp-row { display: flex; gap: 5px; }
+  .lamp { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
+  .lamp.a { background: var(--review); } .lamp.g { background: var(--go); }
+  .gate { display: grid; grid-template-columns: 26px 1fr auto; align-items: center; gap: 12px; padding: 12px; border-radius: 10px; margin: 7px 0; background: var(--surface-2); border: 1px solid var(--line); opacity: 0; transform: translateX(-8px); animation: gateIn .5s ease forwards; }
+  .gate:nth-child(1){animation-delay:.15s} .gate:nth-child(2){animation-delay:.45s} .gate:nth-child(3){animation-delay:.75s} .gate:nth-child(4){animation-delay:1.05s}
+  @keyframes gateIn { to { opacity: 1; transform: translateX(0); } }
+  .dot { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; }
+  .dot svg { width: 13px; height: 13px; stroke: #fff; stroke-width: 2.4; fill: none; }
+  .dot.go { background: var(--go); } .dot.review { background: var(--review); } .dot.pending { background: var(--pending); }
+  .gate-label { font-weight: 600; font-size: 14.5px; } .gate-sub { font-size: 12px; color: var(--ink-faint); }
+  .status { font-family: "Spline Sans Mono"; font-size: 10.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; padding: 4px 9px; border-radius: 999px; }
+  .status.go { color: var(--go); background: rgba(30,142,90,.12); }
+  .status.review { color: var(--review); background: rgba(199,125,17,.13); }
+  .status.pending { color: var(--ink-faint); background: rgba(154,166,176,.16); }
+  .board-foot { margin-top: 14px; padding-top: 13px; border-top: 1px dashed var(--line); display: flex; align-items: center; justify-content: space-between; font-size: 12px; color: var(--ink-faint); }
+  .go-stamp { font-family: "Spline Sans Mono"; font-weight: 700; font-size: 12px; letter-spacing: .14em; color: var(--go); border: 1.5px solid var(--go); border-radius: 6px; padding: 3px 9px; opacity: 0; animation: stampIn .4s ease forwards 1.45s; }
+  @keyframes stampIn { from { opacity: 0; transform: scale(1.25); } to { opacity: 1; transform: scale(1); } }
+
+  section { padding: 50px 0; }
+  .sec-head { margin-bottom: 26px; }
+  .sec-head h2 { font-size: clamp(26px, 4vw, 36px); font-weight: 700; margin-top: 8px; }
+
+  .checks { display: grid; gap: 10px; }
+  .check { display: grid; grid-template-columns: 26px 1fr; gap: 14px; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: 11px; padding: 16px 18px; box-shadow: var(--shadow); }
+  .check .tick { width: 22px; height: 22px; border-radius: 50%; background: rgba(30,142,90,.13); display: grid; place-items: center; margin-top: 1px; }
+  .check .tick svg { width: 12px; height: 12px; stroke: var(--go); stroke-width: 2.6; fill: none; }
+  .check b { font-weight: 600; }
+  .check span { color: var(--ink-soft); }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; box-shadow: var(--shadow); }
+  .card .ctag { font-family: "Spline Sans Mono"; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--brand-deep); font-weight: 600; }
+  .card h3 { font-size: 17px; font-weight: 700; margin: 8px 0 8px; }
+  .card p { margin: 0; font-size: 14px; color: var(--ink-soft); }
+
+  .xp { display: grid; grid-template-columns: 168px 1fr; gap: 28px; padding: 24px 0; border-top: 1px solid var(--line); }
+  .xp:first-of-type { border-top: none; }
+  .xp-when { font-family: "Spline Sans Mono"; font-size: 13px; color: var(--ink-faint); font-weight: 500; }
+  .xp-role { font-family: "Archivo"; font-weight: 700; font-size: 19px; }
+  .xp-org { color: var(--brand-deep); font-weight: 600; font-size: 14px; margin: 2px 0 12px; }
+  .xp-group { font-family: "Spline Sans Mono"; font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-faint); font-weight: 600; margin: 14px 0 6px; }
+  .xp ul { margin: 0; padding-left: 18px; }
+  .xp li { font-size: 14.5px; color: var(--ink-soft); margin: 8px 0; }
+  .xp li b { color: var(--ink); font-weight: 600; }
+  .vpill { display: inline-block; font-family: "Spline Sans Mono"; font-size: 10px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--brand-deep); background: rgba(14,124,123,.10); border: 1px solid rgba(14,124,123,.22); border-radius: 6px; padding: 1px 7px; margin-left: 6px; vertical-align: middle; white-space: nowrap; }
+  .metrics { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .metric { font-family: "Spline Sans Mono"; font-size: 12px; font-weight: 600; color: var(--brand-deep); background: rgba(14,124,123,.09); border: 1px solid rgba(14,124,123,.22); border-radius: 7px; padding: 5px 10px; }
+  @media (max-width: 700px) { .xp { grid-template-columns: 1fr; gap: 8px; } }
+
+  .strip { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 700px) { .strip { grid-template-columns: 1fr; } }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; box-shadow: var(--shadow); }
+  .panel h3 { font-family: "Spline Sans Mono"; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 12px; font-weight: 600; }
+  .panel ul { margin: 0; padding-left: 16px; }
+  .panel li { font-size: 14px; color: var(--ink-soft); margin: 6px 0; }
+  .panel li b { color: var(--ink); }
+
+  footer { padding: 54px 0 60px; border-top: 1px solid var(--line); margin-top: 20px; }
+  .foot-grid { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  .foot-grid h2 { font-size: 26px; font-weight: 700; }
+  .foot-links { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+  .foot-links a { font-size: 14px; color: var(--ink-soft); text-decoration: none; font-weight: 500; }
+  .foot-links a:hover { color: var(--brand-deep); }
+
+  a:focus-visible, .btn:focus-visible { outline: 2px solid var(--brand-deep); outline-offset: 3px; border-radius: 6px; }
+  @media (prefers-reduced-motion: reduce) { .gate, .go-stamp { animation: none !important; opacity: 1 !important; transform: none !important; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <div class="brandmark">VJ<span>.</span></div>
+    <div class="nav-links">
+      <a class="hide-sm" href="#readiness">Readiness</a>
+      <a class="hide-sm" href="#how">Competencies</a>
+      <a class="hide-sm" href="#experience">Experience</a>
+      <a class="btn" href="resume.pdf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+        Résumé
+      </a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">// Staff Technical Program Manager · Product Operations</div>
+      <h1>Driving enterprise transformation and <span class="accent">AI readiness at scale.</span></h1>
+      <p class="hero-lede">I'm Vaishali Jadhav — a Technical Program &amp; Product Operations leader steering complex, cross-functional programs through ambiguous launch lifecycles in highly matrixed enterprise cloud environments. I build the operational readiness frameworks, governance standards, and Agile rhythm that let teams ship with predictability.</p>
+      <div class="hero-meta">
+        <span>Alpharetta, GA · Remote, US</span>
+        <span>+1-678-823-0222</span>
+        <a href="mailto:vaicareerpath@gmail.com">vaicareerpath@gmail.com</a>
+        <a href="https://linkedin.com/in/vaishali-jadhav-1b1656357" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="hero-cta">
+        <a class="btn" href="resume.pdf">Download résumé</a>
+        <a class="btn btn-ghost" href="#experience">See the work</a>
+      </div>
+    </div>
+
+    <div class="board" aria-label="Launch readiness board">
+      <div class="board-top">
+        <div class="board-title">Release · launch readiness</div>
+        <div class="lamp-row"><span class="lamp g"></span><span class="lamp g"></span><span class="lamp a"></span><span class="lamp"></span></div>
+      </div>
+      <div>
+        <div class="gate">
+          <div class="dot go"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></div>
+          <div><div class="gate-label">Plan &amp; scope</div><div class="gate-sub">Requirements, risks, owners agreed</div></div>
+          <div class="status go">Ready</div>
+        </div>
+        <div class="gate">
+          <div class="dot go"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></div>
+          <div><div class="gate-label">Build &amp; integrate</div><div class="gate-sub">Engineering complete · tests passing</div></div>
+          <div class="status go">Ready</div>
+        </div>
+        <div class="gate">
+          <div class="dot review"><svg viewBox="0 0 24 24"><path d="M12 7v5l3 3"/></svg></div>
+          <div><div class="gate-label">Readiness review</div><div class="gate-sub">Compliance, GTM &amp; field enablement check</div></div>
+          <div class="status review">In review</div>
+        </div>
+        <div class="gate">
+          <div class="dot pending"><svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></div>
+          <div><div class="gate-label">Launch / GA</div><div class="gate-sub">Cleared to ship to customers</div></div>
+          <div class="status pending">Pending</div>
+        </div>
+      </div>
+      <div class="board-foot">
+        <span>4 gates · 1 owner accountable per gate</span>
+        <span class="go-stamp">SHIP-READY</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- READINESS HIGHLIGHTS (professional summary) -->
+  <section id="readiness">
+    <div class="wrap">
+      <div class="sec-head"><div class="eyebrow">// Professional summary</div><h2>What I bring</h2></div>
+      <div class="checks">
+        <div class="check"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span><div><b>Enterprise leadership</b> <span>— a high-velocity Technical Program and Product Operations leader steering complex, cross-functional programs within highly matrixed enterprise cloud environments.</span></div></div>
+        <div class="check"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span><div><b>Cross-functional alignment</b> <span>— the strategic "connective tissue" across Product, Engineering, Infrastructure, Security, and Revenue, navigating ambiguous launch lifecycles with predictability.</span></div></div>
+        <div class="check"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span><div><b>Framework architecture</b> <span>— builds operational readiness frameworks, compliance governance standards, and Agile/Scrum structures from scratch in rapidly changing settings.</span></div></div>
+        <div class="check"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span><div><b>AI integration strategist</b> <span>— designs productivity workflows leveraging Azure OpenAI (GPT-4), Semantic Kernel, and Generative AI to enhance the user experience.</span></div></div>
+        <div class="check"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span><div><b>Fiscal &amp; operational rigor</b> <span>— cost-conscious oversight of infrastructure, including a 64% cloud-spend optimization using Terraform automation.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETENCIES -->
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head"><div class="eyebrow">// How I operate</div><h2>Core competencies</h2></div>
+      <div class="grid">
+        <div class="card"><div class="ctag">Technical program management</div><h3>Programs through ambiguity</h3><p>Cross-functional program leadership across the product operations lifecycle — planning through uncertainty, risk mitigation, decision capture, and program-health metrics.</p></div>
+        <div class="card"><div class="ctag">Product operations lifecycle</div><h3>Ship-ready, not just code-complete</h3><p>Readiness frameworks and standards across the cloud product development lifecycle (PDLC), release coordination, and predictable development-to-launch flow.</p></div>
+        <div class="card"><div class="ctag">Stakeholder alignment</div><h3>The connective tissue</h3><p>Aligning Product, Engineering, Infrastructure, Security, Compliance, and Operations — executive program-health reporting and consensus building.</p></div>
+        <div class="card"><div class="ctag">Enterprise &amp; generative AI</div><h3>AI that earns its place</h3><p>Azure OpenAI (GPT-4), Semantic Kernel, RAG, LLMs, and prompt engineering applied to platform and personal productivity modernization.</p></div>
+        <div class="card"><div class="ctag">Infrastructure-as-Code</div><h3>Automation with rigor</h3><p>Terraform IaC, CI/CD automated pipelines, cloud modernization, and multi-cloud-portable scheduling for cost and reliability.</p></div>
+        <div class="card"><div class="ctag">Risk &amp; compliance governance</div><h3>Standards that hold</h3><p>Compliance governance standards, security hardening at scale, audit and PII-access controls, and Agile/Scrum evangelism.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-head"><div class="eyebrow">// Track record</div><h2>Where I've done it</h2></div>
+
+      <div class="xp">
+        <div class="xp-when">2013 — Present</div>
+        <div>
+          <div class="xp-role">Strategic Technical Project Lead &amp; Senior DBA</div>
+          <div class="xp-org">Georgia Department of Driver Services (DDS) · Conyers, GA</div>
+
+          <div class="xp-group">Program management &amp; cross-functional impact</div>
+          <ul>
+            <li><b>Statewide product innovation</b> — pioneered and managed the end-to-end launch of Georgia's Fast Lane (MDL) program across all service centers, formulating plans through ambiguous regulatory scenarios and establishing new release-readiness standards.<span class="vpill">Own the outcome</span></li>
+            <li><b>Enterprise process framework modernization</b> — designed and launched the CSC Checklist System across all centers, eliminating manual bottlenecks and systemic errors.<span class="vpill">Better together</span></li>
+            <li><b>Agile transition &amp; governance</b> — established Agile/Scrum from scratch in Azure DevOps, giving executive management data-driven program-health metrics and dashboards.<span class="vpill">Growth mindset</span></li>
+          </ul>
+
+          <div class="xp-group">AI readiness &amp; productivity</div>
+          <ul>
+            <li><b>Generative AI platform modernization</b> — migrating legacy customer-service channels to Azure OpenAI GPT-4 and Semantic Kernel, creating natural-language workflows that up-level organizational productivity.</li>
+            <li><b>Next-gen AI proof of concept</b> — conceived and executed a first-of-its-kind Text-to-Speech AI pilot, aligning compliance, business, and engineering to clear launch roadblocks.<span class="vpill">Ship to learn</span></li>
+          </ul>
+
+          <div class="xp-group">Cloud, security &amp; operational rigor</div>
+          <ul>
+            <li><b>Cloud cost optimization</b> — engineered a multi-cloud, platform-agnostic Terraform IaC scheduling framework with Infrastructure and Finance, powering down idle services overnight.</li>
+            <li><b>Subscription-wide security hardening</b> — directed an enterprise compliance program enforcing minimum TLS 1.2, with automated checks that auto-remediated non-conforming apps without interrupting release lifecycles.</li>
+            <li><b>In-house governance tooling</b> — built an internal PII-access auditing and alerting solution, eliminating the need for expensive third-party software.</li>
+            <li><b>Critical database operations</b> — administer 6 core Microsoft SQL Server clusters; eliminated a recurring deadlock and optimized high-cost queries.</li>
+          </ul>
+
+          <div class="metrics">
+            <span class="metric">↑ 70% faster turnaround</span>
+            <span class="metric">↓ 64% cloud spend (IaC)</span>
+            <span class="metric">50%+ projected AI savings</span>
+            <span class="metric">100% process efficiency</span>
+            <span class="metric">Third-party tool eliminated</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="xp">
+        <div class="xp-when">2006 — 2009</div>
+        <div>
+          <div class="xp-role">Technical Project Lead</div>
+          <div class="xp-org">Vertex Software / NTT Data · Pune, India</div>
+          <ul>
+            <li><b>Global delivery lifecycle framework</b> — self-initiated a "Follow the Sun" delivery model from scratch, championing Agile adoption and training international (Japanese) stakeholders for seamless 24-hour handoffs.<span class="vpill">Better together</span></li>
+            <li><b>Strategic client alignment</b> — built functional prototypes and technical proposals that drove platform expansion and enhanced the Atlas advertising product experience.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="xp">
+        <div class="xp-when">1998 — 2006</div>
+        <div>
+          <div class="xp-role">Earlier engineering roles</div>
+          <div class="xp-org">Featherstone Informatics · Cowles Technology (UK) · Kainos Technology (UK) · Corcomp Infosys</div>
+          <ul>
+            <li>Analyst / programmer and software engineering roles across India and the UK — the hands-on delivery foundation behind the program work that followed.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS / CERTS / EDUCATION -->
+  <section>
+    <div class="wrap">
+      <div class="strip">
+        <div class="panel">
+          <h3>Technical skills</h3>
+          <ul>
+            <li><b>AI &amp; productivity:</b> Azure OpenAI (GPT-4), Semantic Kernel, LLMs, RAG, prompt engineering, Responsible AI, Azure / AWS Speech &amp; Translate</li>
+            <li><b>Cloud &amp; DevOps:</b> Azure DevOps, AWS (RDS, S3), CI/CD pipelines, Terraform (IaC), Agile/Scrum, Azure Boards, VM provisioning</li>
+            <li><b>Data &amp; software:</b> SQL Server (Always On, replication, clustering), SSIS/SSRS/SSAS, T-SQL, C# .NET, MVC, REST APIs, JavaScript, TypeScript</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Certifications</h3>
+          <ul>
+            <li>Google AI Essentials</li>
+            <li>Trustworthy AI: Bias, Ethics &amp; Accountability — Johns Hopkins</li>
+            <li>Develop Generative AI Apps with Azure AI Foundry — Microsoft</li>
+            <li>Microsoft Azure AI Hackathon Winner · Azure Fundamentals</li>
+            <li>AWS Cloud Development &amp; SysOps</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Recognition</h3>
+          <ul>
+            <li>Excalibur Award — cloud &amp; operational modernization delivery</li>
+            <li>IT Star Award — system transformation across matrixed teams</li>
+            <li>State Commendation — service-center modernization</li>
+            <li>Best Employee Award (twice)</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Education &amp; community</h3>
+          <ul>
+            <li>Postgraduate, Computer Science — S.N.D.T. University, Mumbai</li>
+            <li>Graduate Diploma, Systems Management — N.I.I.T., Mumbai</li>
+            <li>Bachelor of Commerce — M.C.C., Mumbai</li>
+            <li>Treasurer &amp; Board Member, High School Fine Arts Alliance</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="eyebrow">// Let's talk</div>
+      <h2>Ready to make your launches predictable.</h2>
+    </div>
+    <div class="foot-links">
+      <a href="mailto:vaicareerpath@gmail.com">vaicareerpath@gmail.com</a>
+      <a href="https://linkedin.com/in/vaishali-jadhav-1b1656357" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="resume.pdf">Download résumé</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
